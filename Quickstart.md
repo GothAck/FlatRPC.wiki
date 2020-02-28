@@ -2,9 +2,9 @@ aka my ADD makes writing anything more in depth somewhat difficult.
 
 ## 1. Download, build, install
 * Install flatc from Flatbuffers
-* git clone this repo
-* make all
-* sudo make install
+* `git clone` this repo
+* `make all`
+* `sudo make install`
 
 ## 2. Set up your project however you wish
 No really, I don't prescribe cmake, make, or anything, just know how to call `flatc` and `flatrpcc`.
