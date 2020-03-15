@@ -16,6 +16,7 @@ No really, I don't prescribe cmake, make, or anything, just know how to call `fl
 
 ## 4. Generate your code
 * `flatc --cpp --gen-mutable --gen-name-strings --gen-object-api --gen-compare --reflect-names --cpp-ptr-type std::shared_ptr --cpp-std c++17 $FILENAME`
+  Note that shared_ptr as ptr-type is kinda required at the moment, this may go away later on, I prefer it, but I understand not everyone will; object API is required, again this may be optional in the future once I get flatter server side calls working.
 * `flatbufcc $FILENAME`
 
 ## 5.
